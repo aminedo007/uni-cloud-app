@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Home - Fictional University{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>Welcome to Fictional University</h1>
+  <p>A modern university focused on teaching, research and community.
+     Browse our departments and stay up to date with the latest news.</p>
+  <a class="button" href="/departments">Explore departments</a>
+</section>
+
+<section>
+  <h2>About us</h2>
+  <p>Founded in 1990, Fictional University offers programs in science,
+     engineering, business and the humanities to more than 10,000 students.</p>
+</section>
+
+<section>
+  <h2>Recent announcements</h2>
+  {% if announcements %}
+    {% for a in announcements %}
+      <article class="card">
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.content }}</p>
+      </article>
+    {% endfor %}
+  {% else %}
+    <p>No announcements yet.</p>
+  {% endif %}
+</section>
+{% endblock %}
