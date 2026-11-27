@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}{{ announcement.title }} - Fictional University{% endblock %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='news.css') }}">
+
+<a class="back-link" href="/announcements">← Back to announcements</a>
+
+<article class="card">
+  <span class="news-category">{{ announcement.category }}</span>
+  <h1>{{ announcement.title }}</h1>
+  <p class="news-date">{{ announcement.created_at.strftime('%d/%m/%Y') }}</p>
+  <p>{{ announcement.content }}</p>
+</article>
+{% endblock %}

@@ -1,0 +1,38 @@
+.news-category {
+  display: inline-block;
+  background: #C6A45D;
+  color: #142B4A;
+  padding: 2px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.news-date {
+  color: #142B4A;
+  opacity: 0.7;
+  font-size: 0.9rem;
+  margin: 0.3rem 0 0.8rem;
+}
+
+.card h3 a {
+  text-decoration: none;
+}
+
+.card h3 a:hover {
+  text-decoration: underline;
+}
+
+.read-more {
+  font-weight: bold;
+  color: #142B4A;
+}
+
+.read-more:hover {
+  color: #C6A45D;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+}
