@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Announcements - Fictional University{% endblock %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='news.css') }}">
+
+<h1>Announcements</h1>
+
+{% if announcements %}
+  {% for a in announcements %}
+    <article class="card">
+      <span class="news-category">{{ a.category }}</span>
+      <h3><a href="/announcements/{{ a.id }}">{{ a.title }}</a></h3>
+      <p class="news-date">{{ a.created_at.strftime('%d/%m/%Y') }}</p>
+      <p>{{ a.content }}</p>
+      <a class="read-more" href="/announcements/{{ a.id }}">Read more →</a>
+    </article>
+  {% endfor %}
+{% else %}
+  <p>No announcements yet.</p>
+{% endif %}
+{% endblock %}
