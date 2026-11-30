@@ -25,3 +25,20 @@ INSERT INTO announcements (title, content, category) VALUES
 ('Library Extended Opening Hours', 'During the exam period the library will be open from 8:00 to 22:00, Sunday to Thursday.', 'Campus'),
 ('Guest Lecture: AI in Healthcare', 'The Computer Science department invites all students to a free guest lecture in Amphitheater B.', 'Event'),
 ('Campus Closed for National Holiday', 'The university will be closed on the national holiday. Classes resume the following working day.', 'General');
+
+CREATE TABLE departments (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(150) NOT NULL,
+    description TEXT NOT NULL
+);
+
+INSERT INTO departments (name, description) VALUES
+('Mathematics', 'Offers courses in algebra, analysis, probability and statistics, with applications in science, engineering and computing.'),
+('Physics', 'Covers mechanics, electromagnetism, optics and modern physics, with laboratory work to develop experimental skills.'),
+('Chemistry', 'Teaches general, organic and analytical chemistry, with practical laboratory sessions and applications in industry and the environment.'),
+('Computer Science', 'Teaches programming, algorithms, databases, networks and artificial intelligence, with practical projects in every year.'),
+('Biology', 'Studies living organisms, from cells and genetics to ecology, with laboratory and field work.'),
+('Foreign Languages', 'Provides language courses, mainly English and French, to help students communicate in academic and professional settings.'),
+('Follow-up Unit (Science and Techniques of Physical and Sporting Activities)', 'Supports and monitors the students and teaching activities of the Science and Techniques of Physical and Sporting Activities program.'),
+('Agronomic Sciences Unit', 'Supports teaching and follow-up in agronomic sciences, covering plant production, soil and sustainable agriculture.'),
+('Infotronics Unit', 'Supports teaching in infotronics, which combines computing, electronics and embedded systems.');

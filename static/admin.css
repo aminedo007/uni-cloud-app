@@ -1,0 +1,150 @@
+.admin-box {
+  max-width: 420px;
+  margin: 2rem auto;
+  background: #fff;
+  border: 1px solid #e3dfd3;
+  border-top: 5px solid var(--gold, #C6A45D);
+  border-radius: 8px;
+  padding: 2rem;
+}
+
+.admin-box h1 {
+  margin-top: 0;
+  text-align: center;
+}
+
+/* Forms */
+.admin-form label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.admin-form input,
+.admin-form select,
+.admin-form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 0.3rem;
+  border: 1px solid #c9c4b5;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  background: #fff;
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.admin-form textarea:focus {
+  outline: 2px solid var(--gold, #C6A45D);
+  border-color: var(--gold, #C6A45D);
+}
+
+.admin-error {
+  background: #fdecea;
+  color: #b3261e;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: var(--navy, #142B4A);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--gold, #C6A45D);
+  color: var(--navy, #142B4A);
+}
+
+.btn-small {
+  padding: 0.3rem 0.8rem;
+  font-size: 0.9rem;
+}
+
+.btn-danger {
+  background: #b3261e;
+}
+
+.btn-danger:hover {
+  background: #8c1d18;
+  color: #fff;
+}
+
+.btn-link {
+  margin-left: 1rem;
+}
+
+/* Dashboard */
+.admin-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-top h1 {
+  margin: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.admin-table th {
+  background: var(--navy, #142B4A);
+  color: #fff;
+  text-align: left;
+  padding: 0.8rem;
+}
+
+.admin-table td {
+  padding: 0.8rem;
+  border-bottom: 1px solid #e3dfd3;
+}
+
+.admin-table tr:nth-child(even) td {
+  background: #faf8f3;
+}
+
+.admin-table tr:hover td {
+  background: #f1ecdd;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--gold, #C6A45D);
+  color: var(--navy, #142B4A);
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.actions form {
+  display: inline;
+}

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}">
+
+<div class="admin-box" style="max-width: 700px;">
+  <h1>{% if announcement %}Edit{% else %}Add{% endif %} announcement</h1>
+
+  <form method="post" class="admin-form">
+    <label>Title</label>
+    <input type="text" name="title" maxlength="200" required
+           value="{{ announcement.title if announcement else '' }}">
+
+    <label>Category</label>
+    <select name="category">
+      {% for c in categories %}
+        <option value="{{ c }}" {% if announcement and announcement.category == c %}selected{% endif %}>{{ c }}</option>
+      {% endfor %}
+      {% if announcement and announcement.category not in categories %}
+        <option value="{{ announcement.category }}" selected>{{ announcement.category }}</option>
+      {% endif %}
+    </select>
+
+    <label>Content</label>
+    <textarea name="content" rows="8" required>{{ announcement.content if announcement else '' }}</textarea>
+
+    <p>
+      <button type="submit" class="btn">Save</button>
+      <a href="/admin/" class="btn-link">Cancel</a>
+    </p>
+  </form>
+</div>
+{% endblock %}

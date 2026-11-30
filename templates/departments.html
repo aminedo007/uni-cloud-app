@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Departments - Fictional University{% endblock %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='departments.css') }}">
+
+<h1>Our Departments</h1>
+<p>Explore the academic departments of Fictional University.</p>
+
+{% if departments %}
+  <div class="dept-grid">
+    {% for d in departments %}
+      <article class="card dept-card">
+        <h3>{{ d.name }}</h3>
+        <p>{{ d.description }}</p>
+      </article>
+    {% endfor %}
+  </div>
+{% else %}
+  <p>No departments yet.</p>
+{% endif %}
+{% endblock %}

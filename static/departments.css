@@ -1,0 +1,27 @@
+.dept-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.dept-card {
+  margin-bottom: 0;
+  border-top: 5px solid var(--gold, #C6A45D);
+  border-left: 1px solid #e3dfd3;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dept-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.dept-card h3 {
+  margin-top: 0;
+  color: var(--navy, #142B4A);
+}
+
+.dept-card p {
+  margin-bottom: 0;
+}
